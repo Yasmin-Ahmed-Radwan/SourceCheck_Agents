@@ -1,0 +1,3 @@
+Notice B | Published December 18
+This notice replaces Notice A.
+For Lab 08, submit a GitHub repository link by December 22.

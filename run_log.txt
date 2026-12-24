@@ -1,0 +1,20 @@
+[Analyst] Notice A → a ZIP file by December 20
+[Reviewer] revise: Notice B explicitly replaces Notice A.
+[Supervisor] Revising once using the replacement notice.
+[Analyst] Notice B → a GitHub repository link by December 22
+[Reviewer] approved: The draft matches Notice B and no unresolved conflict remains.
+[Supervisor] Finishing with status: approved.
+
+Verified checklist
+Submit: a GitHub repository link
+Deadline: December 22
+Source: Notice B
+Evidence: For Lab 08, submit a GitHub repository link by December 22.
+[Checkpoint] Saved thread lab08-final.
+[Checkpoint] Restored thread lab08-final.
+
+Verified checklist
+Submit: a GitHub repository link
+Deadline: December 22
+Source: Notice B
+Evidence: For Lab 08, submit a GitHub repository link by December 22.
